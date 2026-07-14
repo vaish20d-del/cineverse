@@ -1,0 +1,6 @@
+{
+  "name": "CineVerse",
+  "description": "Discover. Review. Share. A modern, cinematic movie review platform with personalized recommendations, interactive review systems, and watchlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
